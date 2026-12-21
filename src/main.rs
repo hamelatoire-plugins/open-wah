@@ -1,6 +1,6 @@
 use nice_plug::prelude::*;
-use wah::Wah;
+use wah::OpenWah;
 
 fn main() {
-    nice_export_standalone::<Wah>();
+    nice_export_standalone::<OpenWah>();
 }
